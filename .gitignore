@@ -1,0 +1,5 @@
+# Raw downloads are large; run src/01_download_data.py to fetch them
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
